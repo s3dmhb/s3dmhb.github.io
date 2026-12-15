@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>smhb.sa | البوابة الرئيسية</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg-color: #f8fafc;
+      --card-bg: #ffffff;
+      --text-main: #0f172a;
+      --text-muted: #64748b;
+      --accent: #0f766e;
+      --accent-hover: #115e59;
+      --border: #e2e8f0;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Cairo', sans-serif;
+      background-color: var(--bg-color);
+      color: var(--text-main);
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 2rem 1rem;
+      line-height: 1.6;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 720px;
+      text-align: center;
+    }
+
+    .header {
+      margin-bottom: 2.5rem;
+    }
+
+    .domain-badge {
+      display: inline-block;
+      background: #ccfbf1;
+      color: var(--accent);
+      font-weight: 700;
+      font-size: 0.9rem;
+      padding: 0.3rem 1rem;
+      border-radius: 999px;
+      margin-bottom: 0.75rem;
+      letter-spacing: 0.5px;
+      direction: ltr;
+    }
+
+    .header h1 {
+      font-size: 2rem;
+      font-weight: 700;
+      margin-bottom: 0.5rem;
+    }
+
+    .header p {
+      color: var(--text-muted);
+      font-size: 1.05rem;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 1.25rem;
+      text-align: right;
+    }
+
+    .card {
+      background: var(--card-bg);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 1.75rem;
+      text-decoration: none;
+      color: inherit;
+      transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 12px 24px -8px rgba(15, 23, 42, 0.08);
+      border-color: var(--accent);
+    }
+
+    .card-title {
+      font-size: 1.25rem;
+      font-weight: 700;
+      margin-bottom: 0.5rem;
+      color: var(--text-main);
+    }
+
+    .card-desc {
+      font-size: 0.95rem;
+      color: var(--text-muted);
+      margin-bottom: 1.5rem;
+    }
+
+    .card-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      color: var(--accent);
+      font-weight: 700;
+      font-size: 0.95rem;
+    }
+
+    .card.placeholder {
+      border-style: dashed;
+      background: transparent;
+      pointer-events: none;
+      opacity: 0.7;
+    }
+
+    footer {
+      margin-top: 3rem;
+      font-size: 0.85rem;
+      color: var(--text-muted);
+    }
+  </style>
+</head>
+<body>
+
+  <main class="container">
+    <header class="header">
+      <span class="domain-badge">smhb.sa</span>
+      <h1>مرحباً بكم في البوابة الرئيسية</h1>
+      <p>منصة تجمع المشاريع والخدمات والصفحات الخاصة</p>
+    </header>
+
+    <section class="grid">
+      <!-- البطاقة الأولى: مشروع /BH/ -->
+      <a href="/BH/" class="card">
+        <div>
+          <h2 class="card-title">صفحة BH</h2>
+          <p class="card-desc">الدخول المباشر إلى المنصة والتطبيق التفاعلي الخاص بـ BH.</p>
+        </div>
+        <span class="card-link">فتح الصفحة ←</span>
+      </a>
+
+      <!-- بطاقة احتياطية للمشاريع القادمة (يمكنك نسخها وتعديلها مستقبلاً) -->
+      <div class="card placeholder">
+        <div>
+          <h2 class="card-title">مشاريع قادمة</h2>
+          <p class="card-desc">مساحة مخصصة لإضافة الصفحات والخدمات الجديدة مستقبلاً.</p>
+        </div>
+        <span class="card-link" style="color: var(--text-muted);">قريباً</span>
+      </div>
+    </section>
+
+    <footer>
+      &copy; <span id="year"></span> smhb.sa — جميع الحقوق محفوظة
+    </footer>
+  </main>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+
+</body>
+</html>
