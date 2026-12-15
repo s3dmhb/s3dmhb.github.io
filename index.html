@@ -18,61 +18,61 @@ body{
   display:flex;
   flex-direction:column;
   align-items:center;
-  padding:1.5rem 1.25rem 6.75rem;
+  padding:.9rem .9rem 5rem;
   overflow-x:hidden;
 }
 .app{
   width:100%;
-  max-width:480px;
+  max-width:430px;
   display:flex;
   flex-direction:column;
-  gap:1.5rem;
+  gap:.85rem;
 }
 
-/* بطاقة الهوية والشعار */
+/* بطاقة الهوية والشعار - مضغوطة ومتناسقة */
 .hero{
   background:linear-gradient(145deg,rgba(255,255,255,.11) 0%,rgba(255,255,255,.03) 100%);
   backdrop-filter:blur(16px);
   -webkit-backdrop-filter:blur(16px);
   border:1px solid rgba(255,255,255,.18);
-  border-radius:30px;
-  padding:2.15rem 1.5rem 1.85rem;
+  border-radius:24px;
+  padding:1.25rem 1rem 1.1rem;
   text-align:center;
-  box-shadow:0 24px 48px -12px rgba(0,0,0,.4);
+  box-shadow:0 16px 32px -10px rgba(0,0,0,.4);
   position:relative;
   overflow:hidden;
 }
 .hero::before{
   content:"";
   position:absolute;
-  top:-45%;
+  top:-40%;
   left:50%;
   transform:translateX(-50%);
-  width:250px;
-  height:250px;
+  width:200px;
+  height:200px;
   background:radial-gradient(circle,rgba(250,204,21,.2) 0%,transparent 70%);
   pointer-events:none;
 }
 .logo{
-  width:205px;
-  height:205px;
-  margin:0 auto 1rem;
+  width:150px;
+  height:150px;
+  margin:0 auto .65rem;
   display:flex;
   align-items:center;
   justify-content:center;
   background:rgba(5,46,45,.55);
   border-radius:50%;
   border:1.5px solid rgba(250,204,21,.35);
-  padding:.35rem;
+  padding:.2rem;
   overflow:hidden;
-  box-shadow:0 12px 28px rgba(0,0,0,.3);
+  box-shadow:0 8px 20px rgba(0,0,0,.3);
 }
 .logo img{
   width:100%;
   height:100%;
   object-fit:contain;
-  transform:scale(1.12);
-  filter:drop-shadow(0 4px 10px rgba(0,0,0,.35));
+  transform:scale(1.15);
+  filter:drop-shadow(0 3px 8px rgba(0,0,0,.35));
 }
 .pill{
   display:inline-block;
@@ -80,77 +80,73 @@ body{
   color:#facc15;
   border:1px solid rgba(250,204,21,.35);
   font-weight:700;
-  font-size:.85rem;
-  padding:.25rem .95rem;
+  font-size:.78rem;
+  padding:.15rem .75rem;
   border-radius:999px;
-  margin-bottom:.65rem;
+  margin-bottom:.35rem;
   direction:ltr;
   letter-spacing:.4px;
 }
 .hero h1{
-  font-size:1.65rem;
+  font-size:1.45rem;
   font-weight:800;
-  margin-bottom:.3rem;
-  letter-spacing:1.5px;
+  margin-bottom:.15rem;
+  letter-spacing:1.2px;
   direction:ltr;
+  line-height:1.2;
 }
 .hero p{
-  font-size:.95rem;
+  font-size:.86rem;
   color:#cbd5e1;
 }
 
 /* عنوان قسم المنصات */
 .sec-header{
-  display:flex;
-  align-items:center;
-  justify-content:space-between;
-  padding:0 .35rem;
+  padding:0 .25rem;
+  margin-top:.1rem;
 }
 .sec-title{
-  font-size:1.05rem;
+  font-size:.95rem;
   font-weight:700;
   color:#e2e8f0;
 }
 
-/* بطاقات منصات التواصل */
+/* بطاقات منصات التواصل - ملمومة */
 .social-list{
   display:flex;
   flex-direction:column;
-  gap:.95rem;
+  gap:.6rem;
 }
 .social-card{
   background:rgba(255,255,255,.08);
   backdrop-filter:blur(12px);
   -webkit-backdrop-filter:blur(12px);
   border:1px solid rgba(255,255,255,.16);
-  border-radius:22px;
-  padding:1.15rem 1.25rem;
+  border-radius:18px;
+  padding:.75rem .95rem;
   text-decoration:none;
   color:#fff;
   display:flex;
   align-items:center;
-  gap:1rem;
-  transition:transform .2s ease,background .2s ease,border-color .2s ease,box-shadow .2s ease;
+  gap:.8rem;
+  transition:transform .2s ease,background .2s ease,border-color .2s ease;
 }
 .social-card:active{
   transform:scale(.98);
 }
 .social-card:hover{
   background:rgba(255,255,255,.14);
-  transform:translateY(-2px);
-  box-shadow:0 12px 24px -8px rgba(0,0,0,.3);
 }
 
-/* تخصيص ألوان وأيقونات كل منصة */
 .s-icon{
-  width:52px;
-  height:52px;
-  border-radius:16px;
+  width:42px;
+  height:42px;
+  border-radius:12px;
   display:flex;
   align-items:center;
   justify-content:center;
   flex-shrink:0;
-  box-shadow:0 8px 16px -4px rgba(0,0,0,.35);
+  box-shadow:0 4px 12px rgba(0,0,0,.3);
 }
 .card-x:hover{border-color:rgba(255,255,255,.45)}
 .icon-x{background:linear-gradient(135deg,#1e293b,#090d16);border:1px solid rgba(255,255,255,.15)}
@@ -161,13 +157,13 @@ body{
 .card-yt:hover{border-color:rgba(239,68,68,.55)}
 .icon-yt{background:linear-gradient(135deg,#ef4444,#b91c1c)}
 
-.s-body{flex:1}
-.s-body h3{font-size:1.1rem;font-weight:700;margin-bottom:.15rem}
-.s-body span{font-size:.85rem;color:#cbd5e1;direction:ltr;display:inline-block}
+.s-body{flex:1;line-height:1.3}
+.s-body h3{font-size:.98rem;font-weight:700;margin-bottom:.05rem}
+.s-body span{font-size:.8rem;color:#cbd5e1;direction:ltr;display:inline-block}
 
 .s-arrow{
-  width:34px;
-  height:34px;
+  width:28px;
+  height:28px;
   border-radius:50%;
   background:rgba(255,255,255,.08);
   display:flex;
@@ -175,31 +171,26 @@ body{
   justify-content:center;
   color:#facc15;
   flex-shrink:0;
-  transition:transform .2s ease;
-}
-.social-card:hover .s-arrow{
-  transform:translateX(-3px);
-  background:rgba(250,204,21,.18);
 }
 
-/* شريط التنقل السفلي */
+/* شريط التنقل السفلي - أنحف وأقرب للحافة */
 .nav{
   position:fixed;
-  bottom:1.15rem;
+  bottom:.75rem;
   left:50%;
   transform:translateX(-50%);
-  width:calc(100% - 2.5rem);
-  max-width:420px;
-  background:rgba(4,34,33,.9);
+  width:calc(100% - 1.8rem);
+  max-width:400px;
+  background:rgba(4,34,33,.92);
   backdrop-filter:blur(20px);
   -webkit-backdrop-filter:blur(20px);
   border:1px solid rgba(255,255,255,.18);
-  border-radius:24px;
-  padding:.5rem;
+  border-radius:20px;
+  padding:.38rem;
   display:grid;
   grid-template-columns:1fr 1fr;
-  gap:.5rem;
-  box-shadow:0 15px 35px rgba(0,0,0,.45);
+  gap:.4rem;
+  box-shadow:0 12px 28px rgba(0,0,0,.45);
   z-index:50;
 }
 .btn{
@@ -207,21 +198,20 @@ body{
   border:none;
   color:#cbd5e1;
   font-family:inherit;
-  font-size:.9rem;
+  font-size:.85rem;
   font-weight:700;
-  padding:.62rem;
-  border-radius:18px;
+  padding:.5rem;
+  border-radius:15px;
   display:flex;
   align-items:center;
   justify-content:center;
-  gap:.5rem;
+  gap:.4rem;
   cursor:pointer;
   transition:all .2s ease;
 }
 .btn.active{
   background:linear-gradient(135deg,#14b8a6,#0f766e);
   color:#fff;
-  box-shadow:0 4px 12px rgba(20,184,166,.35);
 }
 .btn:not(.active):hover{
   background:rgba(255,255,255,.08);
@@ -246,60 +236,53 @@ body{
   left:50%;
   transform:translate(-50%,100%);
   width:100%;
-  max-width:480px;
+  max-width:430px;
   background:#073837;
   border-top:1px solid rgba(255,255,255,.22);
-  border-radius:28px 28px 0 0;
-  padding:1rem 1.5rem 2.15rem;
+  border-radius:24px 24px 0 0;
+  padding:.8rem 1.15rem 1.5rem;
   transition:transform .3s cubic-bezier(.16,1,.3,1);
   z-index:100;
-  box-shadow:0 -10px 40px rgba(0,0,0,.5);
 }
 .sheet.open{transform:translate(-50%,0)}
 .handle{
-  width:42px;
-  height:5px;
+  width:36px;
+  height:4px;
   background:rgba(255,255,255,.25);
   border-radius:999px;
-  margin:0 auto 1.15rem;
+  margin:0 auto .85rem;
 }
 .opt{
   display:flex;
   align-items:center;
-  gap:1rem;
-  padding:1.1rem 1.2rem;
-  border-radius:20px;
+  gap:.85rem;
+  padding:.85rem 1rem;
+  border-radius:16px;
   text-decoration:none;
   color:#fff;
   background:rgba(255,255,255,.09);
   border:1px solid rgba(255,255,255,.16);
-  margin-bottom:.85rem;
-  transition:.2s;
-}
-.opt:hover{
-  background:rgba(255,255,255,.15);
-  border-color:rgba(250,204,21,.4);
+  margin-bottom:.65rem;
 }
 .o-icon{
-  width:48px;
-  height:48px;
-  border-radius:14px;
+  width:42px;
+  height:42px;
+  border-radius:12px;
   display:flex;
   align-items:center;
   justify-content:center;
   flex-shrink:0;
   background:linear-gradient(135deg,#0ea5e9,#0284c7);
-  box-shadow:0 6px 14px rgba(14,165,233,.35);
 }
 .close{
   width:100%;
-  padding:.85rem;
-  border-radius:16px;
+  padding:.7rem;
+  border-radius:14px;
   border:none;
   background:rgba(255,255,255,.08);
   color:#cbd5e1;
   font-family:inherit;
-  font-size:.95rem;
+  font-size:.88rem;
   font-weight:700;
   cursor:pointer;
 }
@@ -325,7 +308,7 @@ body{
     <!-- منصة X -->
     <a href="https://x.com/s3dmhb" target="_blank" rel="noopener noreferrer" class="social-card card-x">
       <div class="s-icon icon-x">
-        <svg width="24" height="24" viewBox="0 0 24 24" fill="#ffffff">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="#ffffff">
           <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/>
         </svg>
       </div>
@@ -334,14 +317,14 @@ body{
         <span>@s3dmhb</span>
       </div>
       <div class="s-arrow">
-        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"/></svg>
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"/></svg>
       </div>
     </a>
 
     <!-- منصة إنستغرام -->
     <a href="https://www.instagram.com/s3dmhb" target="_blank" rel="noopener noreferrer" class="social-card card-ig">
       <div class="s-icon icon-ig">
-        <svg width="25" height="25" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+        <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
           <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
           <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
           <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
@@ -352,14 +335,14 @@ body{
         <span>@s3dmhb</span>
       </div>
       <div class="s-arrow">
-        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"/></svg>
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"/></svg>
       </div>
     </a>
 
     <!-- منصة يوتيوب -->
     <a href="https://www.youtube.com/c/s3dhassan" target="_blank" rel="noopener noreferrer" class="social-card card-yt">
       <div class="s-icon icon-yt">
-        <svg width="26" height="26" viewBox="0 0 24 24" fill="#ffffff">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="#ffffff">
           <path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/>
         </svg>
       </div>
@@ -368,7 +351,7 @@ body{
         <span>@s3dhassan</span>
       </div>
       <div class="s-arrow">
-        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"/></svg>
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"/></svg>
       </div>
     </a>
   </section>
@@ -377,11 +360,11 @@ body{
 <!-- شريط التنقل السفلي -->
 <nav class="nav" aria-label="التنقل الرئيسي">
   <button type="button" class="btn active" id="b1" onclick="goHome()">
-    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
     <span>الرئيسية</span>
   </button>
   <button type="button" class="btn" id="b2" onclick="openC()">
-    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
     <span>تواصل معي</span>
   </button>
 </nav>
@@ -390,16 +373,16 @@ body{
 <div class="bg" id="bg" onclick="closeC()"></div>
 <div class="sheet" id="sh" role="dialog" aria-modal="true">
   <div class="handle"></div>
-  <h3 style="text-align:center;margin-bottom:.25rem;font-size:1.2rem">تواصل معي</h3>
-  <p style="text-align:center;color:#cbd5e1;font-size:.88rem;margin-bottom:1.25rem">يسعدني استقبال رسائلكم واستفساراتكم</p>
+  <h3 style="text-align:center;margin-bottom:.15rem;font-size:1.1rem">تواصل معي</h3>
+  <p style="text-align:center;color:#cbd5e1;font-size:.82rem;margin-bottom:.95rem">يسعدني استقبال رسائلكم واستفساراتكم</p>
 
   <a href="mailto:s3dmhb@gmail.com" class="opt">
     <div class="o-icon">
-      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+      <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
     </div>
-    <div style="flex:1">
-      <strong style="display:block;font-size:1rem">إرسال بريد إلكتروني</strong>
-      <span style="font-size:.82rem;color:#cbd5e1">فتح تطبيق البريد لمراسلتي مباشرة</span>
+    <div style="flex:1;line-height:1.3">
+      <strong style="display:block;font-size:.95rem">إرسال بريد إلكتروني</strong>
+      <span style="font-size:.78rem;color:#cbd5e1">فتح تطبيق البريد لمراسلتي مباشرة</span>
     </div>
     <span style="color:#facc15;font-weight:bold">←</span>
   </a>
