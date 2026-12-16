@@ -1,412 +1,1650 @@
-<!DOCTYPE html>
-<html lang="ar" dir="rtl">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
-<meta name="theme-color" content="#052e2d">
-<title>smhb.sa | SMHB</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
-<style>
-*{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
-body{
-  font-family:'Cairo',sans-serif;
-  background:radial-gradient(circle at top,#116a67 0%,#0b4f4d 45%,#052e2d 100%);
-  color:#fff;
-  min-height:100vh;
-  display:flex;
-  flex-direction:column;
-  align-items:center;
-  padding:.9rem .9rem 5rem;
-  overflow-x:hidden;
-}
-.app{
-  width:100%;
-  max-width:430px;
-  display:flex;
-  flex-direction:column;
-  gap:.85rem;
-}
+<!doctype html>
+<html lang="ar" dir="rtl" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#09090B" />
+    <title>SMHB — سعد بن محمد بن حسن</title>
+    <meta
+      name="description"
+      content="الموقع الشخصي والمنصة الرسمية لسعد بن محمد بن حسن (@S3DMHB) — smhb.sa"
+    />
+    <meta property="og:title" content="SMHB — سعد بن محمد بن حسن" />
+    <meta
+      property="og:description"
+      content="الموقع الشخصي والمنصة الرسمية لسعد بن محمد بن حسن (@S3DMHB) — smhb.sa"
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      :root {
+        --font-arabic: "Cairo", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+        --font-latin: "Plus Jakarta Sans", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+        --obsidian: #09090b;
+        --white: #ffffff;
+        --gold: #f5b82e;
+        --gold-soft: #fbd36b;
+        --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+        --ease-spring: cubic-bezier(0.22, 1.15, 0.36, 1);
+      }
 
-/* بطاقة الهوية والشعار - مضغوطة ومتناسقة */
-.hero{
-  background:linear-gradient(145deg,rgba(255,255,255,.11) 0%,rgba(255,255,255,.03) 100%);
-  backdrop-filter:blur(16px);
-  -webkit-backdrop-filter:blur(16px);
-  border:1px solid rgba(255,255,255,.18);
-  border-radius:24px;
-  padding:1.25rem 1rem 1.1rem;
-  text-align:center;
-  box-shadow:0 16px 32px -10px rgba(0,0,0,.4);
-  position:relative;
-  overflow:hidden;
-}
-.hero::before{
-  content:"";
-  position:absolute;
-  top:-40%;
-  left:50%;
-  transform:translateX(-50%);
-  width:200px;
-  height:200px;
-  background:radial-gradient(circle,rgba(250,204,21,.2) 0%,transparent 70%);
-  pointer-events:none;
-}
-.logo{
-  width:150px;
-  height:150px;
-  margin:0 auto .65rem;
-  display:flex;
-  align-items:center;
-  justify-content:center;
-  background:rgba(5,46,45,.55);
-  border-radius:50%;
-  border:1.5px solid rgba(250,204,21,.35);
-  padding:.2rem;
-  overflow:hidden;
-  box-shadow:0 8px 20px rgba(0,0,0,.3);
-}
-.logo img{
-  width:100%;
-  height:100%;
-  object-fit:contain;
-  transform:scale(1.15);
-  filter:drop-shadow(0 3px 8px rgba(0,0,0,.35));
-}
-.pill{
-  display:inline-block;
-  background:rgba(250,204,21,.15);
-  color:#facc15;
-  border:1px solid rgba(250,204,21,.35);
-  font-weight:700;
-  font-size:.78rem;
-  padding:.15rem .75rem;
-  border-radius:999px;
-  margin-bottom:.35rem;
-  direction:ltr;
-  letter-spacing:.4px;
-}
-.hero h1{
-  font-size:1.45rem;
-  font-weight:800;
-  margin-bottom:.15rem;
-  letter-spacing:1.2px;
-  direction:ltr;
-  line-height:1.2;
-}
-.hero p{
-  font-size:.86rem;
-  color:#cbd5e1;
-}
+      *,
+      *::before,
+      *::after {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
 
-/* عنوان قسم المنصات */
-.sec-header{
-  padding:0 .25rem;
-  margin-top:.1rem;
-}
-.sec-title{
-  font-size:.95rem;
-  font-weight:700;
-  color:#e2e8f0;
-}
+      html,
+      body {
+        width: 100%;
+        height: 100%;
+        height: 100dvh;
+        background-color: var(--obsidian);
+        color: var(--white);
+        font-family: var(--font-arabic);
+        -webkit-font-smoothing: antialiased;
+        -moz-osx-font-smoothing: grayscale;
+        overflow: hidden;
+        overscroll-behavior: none;
+      }
 
-/* بطاقات منصات التواصل - ملمومة */
-.social-list{
-  display:flex;
-  flex-direction:column;
-  gap:.6rem;
-}
-.social-card{
-  background:rgba(255,255,255,.08);
-  backdrop-filter:blur(12px);
-  -webkit-backdrop-filter:blur(12px);
-  border:1px solid rgba(255,255,255,.16);
-  border-radius:18px;
-  padding:.75rem .95rem;
-  text-decoration:none;
-  color:#fff;
-  display:flex;
-  align-items:center;
-  gap:.8rem;
-  transition:transform .2s ease,background .2s ease,border-color .2s ease;
-}
-.social-card:active{
-  transform:scale(.98);
-}
-.social-card:hover{
-  background:rgba(255,255,255,.14);
-}
+      ::selection {
+        background: rgba(245, 184, 46, 0.3);
+        color: #ffffff;
+      }
 
-.s-icon{
-  width:42px;
-  height:42px;
-  border-radius:12px;
-  display:flex;
-  align-items:center;
-  justify-content:center;
-  flex-shrink:0;
-  box-shadow:0 4px 12px rgba(0,0,0,.3);
-}
-.card-x:hover{border-color:rgba(255,255,255,.45)}
-.icon-x{background:linear-gradient(135deg,#1e293b,#090d16);border:1px solid rgba(255,255,255,.15)}
+      .font-latin {
+        font-family: var(--font-latin);
+      }
 
-.card-ig:hover{border-color:rgba(236,72,153,.55)}
-.icon-ig{background:linear-gradient(135deg,#f59e0b 0%,#ec4899 50%,#8b5cf6 100%)}
+      /* =========================
+         App Shell (100dvh)
+         ========================= */
+      .app-shell {
+        position: relative;
+        width: 100%;
+        height: 100dvh;
+        overflow: hidden;
+        background-color: var(--obsidian);
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: space-between;
+      }
 
-.card-yt:hover{border-color:rgba(239,68,68,.55)}
-.icon-yt{background:linear-gradient(135deg,#ef4444,#b91c1c)}
+      /* =========================
+         Ambient Backdrop Layer
+         ========================= */
+      .backdrop {
+        position: fixed;
+        inset: 0;
+        overflow: hidden;
+        pointer-events: none;
+        user-select: none;
+        z-index: 0;
+      }
 
-.s-body{flex:1;line-height:1.3}
-.s-body h3{font-size:.98rem;font-weight:700;margin-bottom:.05rem}
-.s-body span{font-size:.8rem;color:#cbd5e1;direction:ltr;display:inline-block}
+      .backdrop-vignette {
+        position: absolute;
+        inset: 0;
+        background: radial-gradient(
+          circle at 50% 42%,
+          rgba(245, 184, 46, 0.055) 0%,
+          rgba(255, 255, 255, 0.015) 32%,
+          rgba(9, 9, 11, 0) 70%
+        );
+      }
 
-.s-arrow{
-  width:28px;
-  height:28px;
-  border-radius:50%;
-  background:rgba(255,255,255,.08);
-  display:flex;
-  align-items:center;
-  justify-content:center;
-  color:#facc15;
-  flex-shrink:0;
-}
+      .ambient-orb {
+        position: absolute;
+        border-radius: 9999px;
+        will-change: transform;
+      }
 
-/* شريط التنقل السفلي - أنحف وأقرب للحافة */
-.nav{
-  position:fixed;
-  bottom:.75rem;
-  left:50%;
-  transform:translateX(-50%);
-  width:calc(100% - 1.8rem);
-  max-width:400px;
-  background:rgba(4,34,33,.92);
-  backdrop-filter:blur(20px);
-  -webkit-backdrop-filter:blur(20px);
-  border:1px solid rgba(255,255,255,.18);
-  border-radius:20px;
-  padding:.38rem;
-  display:grid;
-  grid-template-columns:1fr 1fr;
-  gap:.4rem;
-  box-shadow:0 12px 28px rgba(0,0,0,.45);
-  z-index:50;
-}
-.btn{
-  background:transparent;
-  border:none;
-  color:#cbd5e1;
-  font-family:inherit;
-  font-size:.85rem;
-  font-weight:700;
-  padding:.5rem;
-  border-radius:15px;
-  display:flex;
-  align-items:center;
-  justify-content:center;
-  gap:.4rem;
-  cursor:pointer;
-  transition:all .2s ease;
-}
-.btn.active{
-  background:linear-gradient(135deg,#14b8a6,#0f766e);
-  color:#fff;
-}
-.btn:not(.active):hover{
-  background:rgba(255,255,255,.08);
-  color:#fff;
-}
+      .ambient-orb--gold {
+        top: -8rem;
+        left: 50%;
+        margin-left: -28rem;
+        width: 34rem;
+        height: 34rem;
+        filter: blur(120px);
+        opacity: 0.6;
+        background: radial-gradient(
+          circle,
+          rgba(245, 184, 46, 0.14) 0%,
+          rgba(245, 184, 46, 0.03) 45%,
+          transparent 72%
+        );
+        animation: orb-float-a 18s ease-in-out infinite;
+      }
 
-/* نافذة التواصل المنبثقة */
-.bg{
-  position:fixed;
-  inset:0;
-  background:rgba(0,0,0,.65);
-  backdrop-filter:blur(4px);
-  opacity:0;
-  visibility:hidden;
-  transition:.25s;
-  z-index:90;
-}
-.bg.open{opacity:1;visibility:visible}
-.sheet{
-  position:fixed;
-  bottom:0;
-  left:50%;
-  transform:translate(-50%,100%);
-  width:100%;
-  max-width:430px;
-  background:#073837;
-  border-top:1px solid rgba(255,255,255,.22);
-  border-radius:24px 24px 0 0;
-  padding:.8rem 1.15rem 1.5rem;
-  transition:transform .3s cubic-bezier(.16,1,.3,1);
-  z-index:100;
-}
-.sheet.open{transform:translate(-50%,0)}
-.handle{
-  width:36px;
-  height:4px;
-  background:rgba(255,255,255,.25);
-  border-radius:999px;
-  margin:0 auto .85rem;
-}
-.opt{
-  display:flex;
-  align-items:center;
-  gap:.85rem;
-  padding:.85rem 1rem;
-  border-radius:16px;
-  text-decoration:none;
-  color:#fff;
-  background:rgba(255,255,255,.09);
-  border:1px solid rgba(255,255,255,.16);
-  margin-bottom:.65rem;
-}
-.o-icon{
-  width:42px;
-  height:42px;
-  border-radius:12px;
-  display:flex;
-  align-items:center;
-  justify-content:center;
-  flex-shrink:0;
-  background:linear-gradient(135deg,#0ea5e9,#0284c7);
-}
-.close{
-  width:100%;
-  padding:.7rem;
-  border-radius:14px;
-  border:none;
-  background:rgba(255,255,255,.08);
-  color:#cbd5e1;
-  font-family:inherit;
-  font-size:.88rem;
-  font-weight:700;
-  cursor:pointer;
-}
-</style>
-</head>
-<body>
+      .ambient-orb--white {
+        bottom: -11rem;
+        right: 50%;
+        margin-right: -26rem;
+        width: 32rem;
+        height: 32rem;
+        filter: blur(130px);
+        opacity: 0.55;
+        background: radial-gradient(
+          circle,
+          rgba(255, 255, 255, 0.07) 0%,
+          rgba(245, 184, 46, 0.05) 40%,
+          transparent 72%
+        );
+        animation: orb-float-b 22s ease-in-out infinite;
+      }
 
-<main class="app">
-  <!-- بطاقة الهوية والشعار -->
-  <section class="hero">
-    <div class="logo"><img src="logo.png" alt="شعار SMHB"></div>
-    <span class="pill">smhb.sa</span>
-    <h1>SMHB</h1>
-    <p>حسابات منصات التواصل</p>
-  </section>
+      .cursor-spotlight {
+        display: none;
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 520px;
+        height: 520px;
+        border-radius: 9999px;
+        filter: blur(110px);
+        opacity: 0;
+        will-change: transform, opacity;
+        transition: opacity 0.4s ease;
+        background: radial-gradient(
+          circle,
+          rgba(245, 184, 46, 0.11) 0%,
+          rgba(255, 255, 255, 0.03) 45%,
+          transparent 70%
+        );
+      }
 
-  <!-- قائمة منصات التواصل -->
-  <div class="sec-header">
-    <h2 class="sec-title">المنصات الاجتماعية</h2>
-  </div>
+      @media (min-width: 768px) {
+        .cursor-spotlight {
+          display: block;
+        }
+      }
 
-  <section class="social-list">
-    <!-- منصة X -->
-    <a href="https://x.com/s3dmhb" target="_blank" rel="noopener noreferrer" class="social-card card-x">
-      <div class="s-icon icon-x">
-        <svg width="20" height="20" viewBox="0 0 24 24" fill="#ffffff">
-          <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/>
-        </svg>
+      .watermark-mask {
+        position: absolute;
+        inset: 0;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        mask-image: radial-gradient(
+          ellipse 68% 62% at 50% 48%,
+          rgba(0, 0, 0, 0.95) 0%,
+          rgba(0, 0, 0, 0.45) 52%,
+          transparent 86%
+        );
+        -webkit-mask-image: radial-gradient(
+          ellipse 68% 62% at 50% 48%,
+          rgba(0, 0, 0, 0.95) 0%,
+          rgba(0, 0, 0, 0.45) 52%,
+          transparent 86%
+        );
+      }
+
+      .watermark-track {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        opacity: 0.042;
+        will-change: transform;
+        animation: watermark-drift 28s ease-in-out infinite;
+      }
+
+      .watermark-track img {
+        width: 155vmax;
+        max-width: none;
+        height: auto;
+        filter: blur(1.2px);
+        user-select: none;
+        -webkit-user-drag: none;
+      }
+
+      .mote {
+        position: absolute;
+        border-radius: 9999px;
+        background-color: var(--gold);
+        box-shadow: 0 0 10px 1px rgba(245, 184, 46, 0.45);
+        animation: mote-drift var(--dur, 12s) ease-in-out var(--delay, 0s) infinite;
+        will-change: transform, opacity;
+      }
+
+      .noise-overlay {
+        position: absolute;
+        inset: 0;
+        opacity: 0.028;
+        mix-blend-mode: overlay;
+        background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.82' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+      }
+
+      /* =========================
+         Top Quiet Signature
+         ========================= */
+      .top-signature {
+        position: relative;
+        z-index: 10;
+        padding-top: max(1.25rem, env(safe-area-inset-top));
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        opacity: 0;
+        transform: translate3d(0, -8px, 0);
+        animation: fade-slide-in 0.7s var(--ease-out-expo) 0.05s forwards;
+      }
+
+      .top-signature span {
+        font-family: var(--font-latin);
+        font-size: 11px;
+        font-weight: 500;
+        letter-spacing: 0.28em;
+        color: rgba(255, 255, 255, 0.32);
+        user-select: none;
+      }
+
+      @media (min-width: 640px) {
+        .top-signature {
+          padding-top: 1.75rem;
+        }
+        .top-signature span {
+          font-size: 12px;
+        }
+      }
+
+      /* =========================
+         Main Focal Center
+         ========================= */
+      .main-stage {
+        position: relative;
+        z-index: 10;
+        width: 100%;
+        flex: 1;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 1.75rem;
+        padding: 0 0.5rem 5rem;
+      }
+
+      @media (min-width: 640px) {
+        .main-stage {
+          gap: 2.25rem;
+          padding-bottom: 6rem;
+        }
+      }
+
+      /* =========================
+         Hero Logo Centerpiece
+         ========================= */
+      .hero-logo-wrap {
+        position: relative;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        perspective: 900px;
+        opacity: 0;
+        transform: translate3d(0, 14px, 0) scale(0.92);
+        animation: hero-enter 0.85s var(--ease-out-expo) 0.08s forwards;
+      }
+
+      .hero-backlight {
+        position: absolute;
+        inset: 0;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        pointer-events: none;
+        will-change: transform;
+      }
+
+      .hero-backlight-aura {
+        width: 280px;
+        height: 200px;
+        border-radius: 9999px;
+        filter: blur(72px);
+        background: radial-gradient(
+          ellipse at center,
+          rgba(245, 184, 46, 0.24) 0%,
+          rgba(255, 255, 255, 0.08) 42%,
+          transparent 74%
+        );
+        animation: aura-breathe 9s ease-in-out infinite;
+      }
+
+      @media (min-width: 640px) {
+        .hero-backlight-aura {
+          width: 370px;
+          height: 250px;
+        }
+      }
+
+      /* Framed tightly to visible calligraphy ratio (1.356) */
+      .hero-tilt-stage {
+        position: relative;
+        z-index: 10;
+        width: 248px;
+        height: 183px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        overflow: visible;
+        cursor: default;
+        user-select: none;
+        transform-style: preserve-3d;
+        will-change: transform;
+      }
+
+      @media (min-width: 640px) {
+        .hero-tilt-stage {
+          width: 320px;
+          height: 236px;
+        }
+      }
+
+      @media (min-width: 768px) {
+        .hero-tilt-stage {
+          width: 368px;
+          height: 271px;
+        }
+      }
+
+      .hero-logo-img {
+        width: 236%;
+        max-width: none;
+        height: auto;
+        pointer-events: none;
+        user-select: none;
+        -webkit-user-drag: none;
+        filter: drop-shadow(0 0 28px rgba(245, 184, 46, 0.16))
+          drop-shadow(0 10px 26px rgba(0, 0, 0, 0.65));
+      }
+
+      .hero-logo-fallback {
+        display: none;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+        gap: 0.5rem;
+        padding: 1.5rem;
+      }
+
+      .hero-logo-fallback.is-visible {
+        display: flex;
+      }
+
+      .hero-logo-fallback__name {
+        font-size: 1.875rem;
+        font-weight: 700;
+        letter-spacing: -0.02em;
+        color: #ffffff;
+      }
+
+      .hero-logo-fallback__handle {
+        font-family: var(--font-latin);
+        font-size: 0.875rem;
+        font-weight: 500;
+        color: var(--gold);
+      }
+
+      /* Subtle golden hairline divider */
+      .focal-divider {
+        width: 3rem;
+        height: 1px;
+        background: linear-gradient(
+          90deg,
+          transparent 0%,
+          rgba(245, 184, 46, 0.4) 50%,
+          transparent 100%
+        );
+        opacity: 0;
+        transform: scaleX(0.4);
+        animation: divider-enter 0.65s var(--ease-out-expo) 0.2s forwards;
+      }
+
+      /* =========================
+         Social Media Glass Dock
+         ========================= */
+      .social-dock {
+        width: 100%;
+        max-width: 364px;
+        padding: 0 1rem;
+      }
+
+      @media (min-width: 640px) {
+        .social-dock {
+          max-width: 540px;
+          padding: 0;
+        }
+      }
+
+      @media (min-width: 768px) {
+        .social-dock {
+          max-width: 620px;
+        }
+      }
+
+      .social-grid {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 0.625rem;
+      }
+
+      @media (min-width: 640px) {
+        .social-grid {
+          gap: 1rem;
+        }
+      }
+
+      .social-card {
+        position: relative;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+        text-decoration: none;
+        color: var(--white);
+        overflow: hidden;
+        border-radius: 22px;
+        border: 1px solid rgba(255, 255, 255, 0.08);
+        padding: 1rem 0.625rem;
+        min-height: 112px;
+        background: linear-gradient(
+          180deg,
+          rgba(255, 255, 255, 0.055) 0%,
+          rgba(255, 255, 255, 0.022) 100%
+        );
+        backdrop-filter: blur(16px);
+        -webkit-backdrop-filter: blur(16px);
+        box-shadow:
+          inset 0 1px 0 rgba(255, 255, 255, 0.09),
+          0 12px 32px -12px rgba(0, 0, 0, 0.65);
+        opacity: 0;
+        transform: translate3d(0, 18px, 0) scale(0.96);
+        animation: card-enter 0.6s var(--ease-out-expo) var(--stagger, 0.24s) forwards;
+        transition:
+          transform 0.24s var(--ease-spring),
+          border-color 0.2s ease,
+          box-shadow 0.24s ease;
+        will-change: transform;
+      }
+
+      @media (min-width: 640px) {
+        .social-card {
+          border-radius: 24px;
+          padding: 1.25rem;
+          min-height: 132px;
+        }
+      }
+
+      .social-card:hover {
+        transform: translate3d(0, -4px, 0) scale(1);
+        border-color: rgba(245, 184, 46, 0.5);
+        box-shadow:
+          inset 0 1px 0 rgba(255, 255, 255, 0.14),
+          0 14px 36px -12px rgba(245, 184, 46, 0.22);
+      }
+
+      .social-card:active {
+        transform: translate3d(0, -1px, 0) scale(0.965);
+        transition-duration: 0.1s;
+      }
+
+      .social-card:focus-visible {
+        outline: 2px solid rgba(245, 184, 46, 0.85);
+        outline-offset: 2px;
+      }
+
+      .social-card__sheen {
+        position: absolute;
+        inset: 0;
+        pointer-events: none;
+        opacity: 0;
+        transition: opacity 0.3s ease;
+        background: radial-gradient(
+          150px circle at var(--mx, 50%) var(--my, 50%),
+          rgba(245, 184, 46, 0.14),
+          transparent 72%
+        );
+      }
+
+      .social-card:hover .social-card__sheen {
+        opacity: 1;
+      }
+
+      .social-card__top-glow {
+        position: absolute;
+        top: 0;
+        left: 1rem;
+        right: 1rem;
+        height: 1px;
+        pointer-events: none;
+        opacity: 0;
+        transition: opacity 0.2s ease;
+        background: linear-gradient(
+          90deg,
+          transparent 0%,
+          rgba(245, 184, 46, 0.6) 50%,
+          transparent 100%
+        );
+      }
+
+      .social-card:hover .social-card__top-glow {
+        opacity: 1;
+      }
+
+      .social-card__arrow {
+        position: absolute;
+        top: 0.75rem;
+        left: 0.75rem;
+        width: 14px;
+        height: 14px;
+        color: rgba(255, 255, 255, 0.25);
+        transition:
+          color 0.2s ease,
+          transform 0.2s var(--ease-out-expo);
+      }
+
+      .social-card:hover .social-card__arrow {
+        color: var(--gold);
+        transform: translate3d(-2px, -2px, 0);
+      }
+
+      .social-card__icon-well {
+        position: relative;
+        z-index: 2;
+        width: 40px;
+        height: 40px;
+        margin-bottom: 0.625rem;
+        border-radius: 14px;
+        border: 1px solid rgba(255, 255, 255, 0.09);
+        background: rgba(255, 255, 255, 0.045);
+        color: var(--white);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        transition:
+          border-color 0.2s ease,
+          background-color 0.2s ease,
+          color 0.2s ease;
+      }
+
+      @media (min-width: 640px) {
+        .social-card__icon-well {
+          width: 44px;
+          height: 44px;
+          margin-bottom: 0.75rem;
+        }
+      }
+
+      .social-card:hover .social-card__icon-well {
+        border-color: rgba(245, 184, 46, 0.35);
+        background: rgba(245, 184, 46, 0.11);
+        color: var(--gold);
+      }
+
+      .social-card__icon {
+        width: 19px;
+        height: 19px;
+        display: block;
+      }
+
+      @media (min-width: 640px) {
+        .social-card__icon {
+          width: 21px;
+          height: 21px;
+        }
+      }
+
+      .social-card__meta {
+        position: relative;
+        z-index: 2;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 0.125rem;
+        max-width: 100%;
+      }
+
+      .social-card__name {
+        font-family: var(--font-latin);
+        font-size: 13px;
+        font-weight: 600;
+        letter-spacing: -0.01em;
+        color: var(--white);
+        white-space: nowrap;
+      }
+
+      .social-card__handle {
+        font-family: var(--font-latin);
+        font-size: 11px;
+        font-weight: 500;
+        color: rgba(255, 255, 255, 0.5);
+        white-space: nowrap;
+        overflow: hidden;
+        text-overflow: ellipsis;
+        max-width: 100%;
+        transition: color 0.2s ease;
+      }
+
+      .social-card:hover .social-card__handle {
+        color: rgba(245, 184, 46, 0.9);
+      }
+
+      @media (min-width: 640px) {
+        .social-card__name {
+          font-size: 15px;
+        }
+        .social-card__handle {
+          font-size: 12.5px;
+        }
+      }
+
+      /* =========================
+         Bottom Floating Dynamic Island
+         ========================= */
+      .island-anchor {
+        position: fixed;
+        bottom: max(24px, env(safe-area-inset-bottom));
+        left: 50%;
+        transform: translate3d(-50%, 26px, 0) scale(0.92);
+        z-index: 40;
+        max-width: calc(100vw - 2rem);
+        opacity: 0;
+        animation: island-enter 0.7s var(--ease-out-expo) 0.45s forwards;
+      }
+
+      .island-ring {
+        position: relative;
+        border-radius: 9999px;
+        padding: 1px;
+        overflow: hidden;
+      }
+
+      .island-ring::before {
+        content: "";
+        position: absolute;
+        inset: -120%;
+        pointer-events: none;
+        opacity: 0.85;
+        background: conic-gradient(
+          from 0deg,
+          rgba(255, 255, 255, 0.08) 0deg,
+          rgba(245, 184, 46, 0.68) 54deg,
+          rgba(255, 255, 255, 0.22) 90deg,
+          rgba(255, 255, 255, 0.06) 160deg,
+          rgba(245, 184, 46, 0.32) 235deg,
+          rgba(255, 255, 255, 0.08) 360deg
+        );
+        animation: border-spin 9s linear infinite;
+      }
+
+      .island-capsule {
+        position: relative;
+        border-radius: 9999px;
+        overflow: hidden;
+        background: linear-gradient(
+          180deg,
+          rgba(24, 24, 29, 0.86) 0%,
+          rgba(11, 11, 14, 0.92) 100%
+        );
+        backdrop-filter: blur(22px) saturate(160%);
+        -webkit-backdrop-filter: blur(22px) saturate(160%);
+        box-shadow:
+          inset 0 1px 0 rgba(255, 255, 255, 0.12),
+          inset 0 -1px 0 rgba(245, 184, 46, 0.08),
+          0 20px 50px -12px rgba(0, 0, 0, 0.85),
+          0 0 28px -8px rgba(245, 184, 46, 0.16);
+        transition:
+          width 0.36s var(--ease-spring),
+          transform 0.22s var(--ease-spring);
+      }
+
+      .island-view {
+        display: none;
+        align-items: center;
+        justify-content: center;
+        min-height: 48px;
+      }
+
+      .island-view.is-active {
+        display: flex;
+        animation: island-morph-in 0.24s var(--ease-out-expo) both;
+      }
+
+      /* Idle Button */
+      .island-cta {
+        position: relative;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 0.625rem;
+        min-height: 48px;
+        padding: 0.625rem 1.5rem;
+        border: none;
+        background: transparent;
+        color: var(--white);
+        font-family: var(--font-arabic);
+        font-size: 14.5px;
+        font-weight: 600;
+        white-space: nowrap;
+        cursor: pointer;
+        border-radius: 9999px;
+        overflow: hidden;
+        transition: transform 0.2s var(--ease-spring);
+      }
+
+      @media (min-width: 640px) {
+        .island-cta {
+          font-size: 15px;
+        }
+      }
+
+      .island-cta:hover {
+        transform: scale(1.02);
+      }
+
+      .island-cta:active {
+        transform: scale(0.96);
+      }
+
+      .island-cta:focus-visible {
+        outline: 2px solid rgba(245, 184, 46, 0.85);
+        outline-offset: -2px;
+      }
+
+      .island-cta__shimmer {
+        position: absolute;
+        top: 0;
+        bottom: 0;
+        left: 0;
+        width: 34%;
+        pointer-events: none;
+        background: linear-gradient(
+          90deg,
+          transparent 0%,
+          rgba(245, 184, 46, 0.18) 50%,
+          transparent 100%
+        );
+        animation: shimmer-sweep 6.5s cubic-bezier(0.22, 1, 0.36, 1) infinite;
+      }
+
+      .island-badge-icon {
+        position: relative;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        width: 28px;
+        height: 28px;
+        border-radius: 9999px;
+        background: rgba(245, 184, 46, 0.15);
+        border: 1px solid rgba(245, 184, 46, 0.25);
+        color: var(--gold);
+        flex-shrink: 0;
+        transition: background-color 0.2s ease;
+      }
+
+      .island-cta:hover .island-badge-icon {
+        background: rgba(245, 184, 46, 0.25);
+      }
+
+      /* Opened State */
+      .island-opened {
+        gap: 0.625rem;
+        padding: 0.375rem 0.875rem 0.375rem 0.5rem;
+      }
+
+      .island-status {
+        display: inline-flex;
+        align-items: center;
+        gap: 0.5rem;
+        font-size: 13px;
+        font-weight: 500;
+        color: var(--white);
+        white-space: nowrap;
+      }
+
+      @media (min-width: 640px) {
+        .island-opened {
+          gap: 0.75rem;
+        }
+        .island-status {
+          font-size: 13.5px;
+        }
+      }
+
+      .island-status-icon {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        width: 24px;
+        height: 24px;
+        border-radius: 9999px;
+        background: rgba(245, 184, 46, 0.18);
+        color: var(--gold);
+        flex-shrink: 0;
+      }
+
+      .island-sep {
+        width: 1px;
+        height: 16px;
+        background: rgba(255, 255, 255, 0.12);
+        flex-shrink: 0;
+      }
+
+      .island-copy-btn {
+        display: inline-flex;
+        align-items: center;
+        gap: 0.375rem;
+        min-height: 36px;
+        padding: 0 0.75rem;
+        border: none;
+        border-radius: 9999px;
+        background: rgba(255, 255, 255, 0.07);
+        color: rgba(255, 255, 255, 0.9);
+        font-family: var(--font-arabic);
+        font-size: 12.5px;
+        font-weight: 500;
+        white-space: nowrap;
+        cursor: pointer;
+        transition:
+          background-color 0.15s ease,
+          color 0.15s ease,
+          transform 0.15s ease;
+      }
+
+      .island-copy-btn:hover {
+        background: rgba(245, 184, 46, 0.2);
+        color: var(--gold);
+      }
+
+      .island-copy-btn:active {
+        transform: scale(0.95);
+      }
+
+      .island-copy-btn:focus-visible {
+        outline: 2px solid rgba(245, 184, 46, 0.75);
+        outline-offset: 1px;
+      }
+
+      .island-close-btn {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        width: 32px;
+        height: 32px;
+        flex-shrink: 0;
+        border: none;
+        border-radius: 9999px;
+        background: transparent;
+        color: rgba(255, 255, 255, 0.45);
+        cursor: pointer;
+        transition:
+          background-color 0.15s ease,
+          color 0.15s ease;
+      }
+
+      .island-close-btn:hover {
+        background: rgba(255, 255, 255, 0.08);
+        color: var(--white);
+      }
+
+      .island-close-btn:focus-visible {
+        outline: 2px solid rgba(245, 184, 46, 0.75);
+      }
+
+      /* Copied State */
+      .island-copied {
+        gap: 0.5rem;
+        padding: 0.5rem 1.25rem;
+        font-size: 13.5px;
+        font-weight: 500;
+        color: var(--white);
+        white-space: nowrap;
+      }
+
+      @media (min-width: 640px) {
+        .island-copied {
+          font-size: 14px;
+        }
+      }
+
+      /* =========================
+         Keyframes (Compositor-Only)
+         ========================= */
+      @keyframes fade-slide-in {
+        to {
+          opacity: 1;
+          transform: translate3d(0, 0, 0);
+        }
+      }
+
+      @keyframes hero-enter {
+        to {
+          opacity: 1;
+          transform: translate3d(0, 0, 0) scale(1);
+        }
+      }
+
+      @keyframes divider-enter {
+        to {
+          opacity: 1;
+          transform: scaleX(1);
+        }
+      }
+
+      @keyframes card-enter {
+        to {
+          opacity: 1;
+          transform: translate3d(0, 0, 0) scale(1);
+        }
+      }
+
+      @keyframes island-enter {
+        to {
+          opacity: 1;
+          transform: translate3d(-50%, 0, 0) scale(1);
+        }
+      }
+
+      @keyframes island-morph-in {
+        from {
+          opacity: 0;
+          transform: scale(0.95);
+        }
+        to {
+          opacity: 1;
+          transform: scale(1);
+        }
+      }
+
+      @keyframes watermark-drift {
+        0% {
+          transform: translate3d(-1.5%, -1%, 0) scale(1.02) rotate(-0.8deg);
+        }
+        50% {
+          transform: translate3d(1.5%, 1.2%, 0) scale(1.06) rotate(0.8deg);
+        }
+        100% {
+          transform: translate3d(-1.5%, -1%, 0) scale(1.02) rotate(-0.8deg);
+        }
+      }
+
+      @keyframes aura-breathe {
+        0%,
+        100% {
+          transform: translate3d(0, 0, 0) scale(1);
+          opacity: 0.55;
+        }
+        50% {
+          transform: translate3d(0, -8px, 0) scale(1.08);
+          opacity: 0.82;
+        }
+      }
+
+      @keyframes orb-float-a {
+        0%,
+        100% {
+          transform: translate3d(0, 0, 0) scale(1);
+        }
+        50% {
+          transform: translate3d(4%, -5%, 0) scale(1.07);
+        }
+      }
+
+      @keyframes orb-float-b {
+        0%,
+        100% {
+          transform: translate3d(0, 0, 0) scale(1);
+        }
+        50% {
+          transform: translate3d(-4%, 4%, 0) scale(1.09);
+        }
+      }
+
+      @keyframes mote-drift {
+        0% {
+          transform: translate3d(0, 12px, 0) scale(0.85);
+          opacity: 0;
+        }
+        25% {
+          opacity: 0.55;
+        }
+        75% {
+          opacity: 0.4;
+        }
+        100% {
+          transform: translate3d(14px, -28px, 0) scale(1.1);
+          opacity: 0;
+        }
+      }
+
+      @keyframes shimmer-sweep {
+        0% {
+          transform: translate3d(-120%, 0, 0) skewX(-20deg);
+        }
+        45%,
+        100% {
+          transform: translate3d(260%, 0, 0) skewX(-20deg);
+        }
+      }
+
+      @keyframes border-spin {
+        0% {
+          transform: rotate(0deg);
+        }
+        100% {
+          transform: rotate(360deg);
+        }
+      }
+
+      /* Reduced Motion Compliance */
+      @media (prefers-reduced-motion: reduce) {
+        *,
+        *::before,
+        *::after {
+          animation-duration: 0.01ms !important;
+          animation-iteration-count: 1 !important;
+          transition-duration: 0.01ms !important;
+        }
+
+        .top-signature,
+        .hero-logo-wrap,
+        .focal-divider,
+        .social-card {
+          opacity: 1 !important;
+          transform: none !important;
+        }
+
+        .island-anchor {
+          opacity: 1 !important;
+          transform: translate3d(-50%, 0, 0) !important;
+        }
+
+        .cursor-spotlight {
+          display: none !important;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="app-shell">
+      <!-- Ambient Obsidian Canvas & Calligraphic Watermark -->
+      <div class="backdrop" aria-hidden="true">
+        <div class="backdrop-vignette"></div>
+        <div class="ambient-orb ambient-orb--gold"></div>
+        <div class="ambient-orb ambient-orb--white"></div>
+        <div class="cursor-spotlight" id="cursorSpotlight"></div>
+
+        <div class="watermark-mask">
+          <div class="watermark-track">
+            <img src="logo.png" alt="" draggable="false" />
+          </div>
+        </div>
+
+        <span class="mote" style="top: 18%; left: 16%; width: 3px; height: 3px; --dur: 11s; --delay: 0s;"></span>
+        <span class="mote" style="top: 28%; left: 82%; width: 2.5px; height: 2.5px; --dur: 14s; --delay: 2.2s;"></span>
+        <span class="mote" style="top: 64%; left: 12%; width: 2px; height: 2px; --dur: 13s; --delay: 4.1s;"></span>
+        <span class="mote" style="top: 72%; left: 86%; width: 3px; height: 3px; --dur: 15s; --delay: 1.5s;"></span>
+        <span class="mote" style="top: 42%; left: 24%; width: 2px; height: 2px; --dur: 12s; --delay: 6s;"></span>
+        <span class="mote" style="top: 38%; left: 74%; width: 2.5px; height: 2.5px; --dur: 16s; --delay: 3.4s;"></span>
+        <span class="mote" style="top: 80%; left: 34%; width: 2px; height: 2px; --dur: 13.5s; --delay: 5.2s;"></span>
+        <span class="mote" style="top: 14%; left: 62%; width: 2.5px; height: 2.5px; --dur: 14.5s; --delay: 7.1s;"></span>
+
+        <div class="noise-overlay"></div>
       </div>
-      <div class="s-body">
-        <h3>منصة إكس (X)</h3>
-        <span>@s3dmhb</span>
-      </div>
-      <div class="s-arrow">
-        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"/></svg>
-      </div>
-    </a>
 
-    <!-- منصة إنستغرام -->
-    <a href="https://www.instagram.com/s3dmhb" target="_blank" rel="noopener noreferrer" class="social-card card-ig">
-      <div class="s-icon icon-ig">
-        <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
-          <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
-          <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
-          <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
-        </svg>
+      <!-- Quiet Top Domain Signature -->
+      <div class="top-signature">
+        <span dir="ltr">smhb.sa</span>
       </div>
-      <div class="s-body">
-        <h3>إنستغرام (Instagram)</h3>
-        <span>@s3dmhb</span>
-      </div>
-      <div class="s-arrow">
-        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"/></svg>
-      </div>
-    </a>
 
-    <!-- منصة يوتيوب -->
-    <a href="https://www.youtube.com/c/s3dhassan" target="_blank" rel="noopener noreferrer" class="social-card card-yt">
-      <div class="s-icon icon-yt">
-        <svg width="22" height="22" viewBox="0 0 24 24" fill="#ffffff">
-          <path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/>
-        </svg>
-      </div>
-      <div class="s-body">
-        <h3>يوتيوب (YouTube)</h3>
-        <span>@s3dhassan</span>
-      </div>
-      <div class="s-arrow">
-        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"/></svg>
-      </div>
-    </a>
-  </section>
-</main>
+      <!-- Main Focal Composition -->
+      <main class="main-stage">
+        <!-- Centerpiece Calligraphy Logo -->
+        <div class="hero-logo-wrap">
+          <div class="hero-backlight" id="heroBacklight" aria-hidden="true">
+            <div class="hero-backlight-aura"></div>
+          </div>
 
-<!-- شريط التنقل السفلي -->
-<nav class="nav" aria-label="التنقل الرئيسي">
-  <button type="button" class="btn active" id="b1" onclick="goHome()">
-    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
-    <span>الرئيسية</span>
-  </button>
-  <button type="button" class="btn" id="b2" onclick="openC()">
-    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
-    <span>تواصل معي</span>
-  </button>
-</nav>
+          <div class="hero-tilt-stage" id="heroTiltStage">
+            <img
+              src="logo.png"
+              alt="شعار سعد بن محمد بن حسن - @S3DMHB"
+              draggable="false"
+              class="hero-logo-img"
+              id="heroLogoImg"
+            />
+            <div class="hero-logo-fallback" id="heroLogoFallback">
+              <span class="hero-logo-fallback__name">سعد بن محمد بن حسن</span>
+              <span dir="ltr" class="hero-logo-fallback__handle">@S3DMHB</span>
+            </div>
+          </div>
+        </div>
 
-<!-- نافذة البريد الإلكتروني المنبثقة -->
-<div class="bg" id="bg" onclick="closeC()"></div>
-<div class="sheet" id="sh" role="dialog" aria-modal="true">
-  <div class="handle"></div>
-  <h3 style="text-align:center;margin-bottom:.15rem;font-size:1.1rem">تواصل معي</h3>
-  <p style="text-align:center;color:#cbd5e1;font-size:.82rem;margin-bottom:.95rem">يسعدني استقبال رسائلكم واستفساراتكم</p>
+        <!-- Subtle Golden Hairline Divider -->
+        <div class="focal-divider" aria-hidden="true"></div>
 
-  <a href="mailto:s3dmhb@gmail.com" class="opt">
-    <div class="o-icon">
-      <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+        <!-- Social Media Glass Dock -->
+        <nav class="social-dock" aria-label="منصات التواصل الاجتماعي">
+          <div class="social-grid">
+            <!-- X (Twitter) -->
+            <a
+              href="https://x.com/s3dmhb"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="حساب X (@s3dmhb)"
+              class="social-card"
+              style="--stagger: 0.24s;"
+            >
+              <span class="social-card__sheen" aria-hidden="true"></span>
+              <span class="social-card__top-glow" aria-hidden="true"></span>
+              <svg
+                class="social-card__arrow"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path d="M17 17 7 7" />
+                <path d="M7 17V7h10" />
+              </svg>
+              <div class="social-card__icon-well">
+                <svg class="social-card__icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z" />
+                </svg>
+              </div>
+              <div class="social-card__meta">
+                <span class="social-card__name">X</span>
+                <span dir="ltr" class="social-card__handle">@s3dmhb</span>
+              </div>
+            </a>
+
+            <!-- Instagram -->
+            <a
+              href="https://www.instagram.com/s3dmhb"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="حساب Instagram (@s3dmhb)"
+              class="social-card"
+              style="--stagger: 0.32s;"
+            >
+              <span class="social-card__sheen" aria-hidden="true"></span>
+              <span class="social-card__top-glow" aria-hidden="true"></span>
+              <svg
+                class="social-card__arrow"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path d="M17 17 7 7" />
+                <path d="M7 17V7h10" />
+              </svg>
+              <div class="social-card__icon-well">
+                <svg
+                  class="social-card__icon"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.85"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <rect width="20" height="20" x="2" y="2" rx="5.5" ry="5.5" />
+                  <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+                  <circle cx="17.5" cy="6.5" r="0.9" fill="currentColor" stroke="none" />
+                </svg>
+              </div>
+              <div class="social-card__meta">
+                <span class="social-card__name">Instagram</span>
+                <span dir="ltr" class="social-card__handle">@s3dmhb</span>
+              </div>
+            </a>
+
+            <!-- YouTube -->
+            <a
+              href="https://www.youtube.com/c/s3dhassan"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="قناة YouTube (@s3dhassan)"
+              class="social-card"
+              style="--stagger: 0.40s;"
+            >
+              <span class="social-card__sheen" aria-hidden="true"></span>
+              <span class="social-card__top-glow" aria-hidden="true"></span>
+              <svg
+                class="social-card__arrow"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path d="M17 17 7 7" />
+                <path d="M7 17V7h10" />
+              </svg>
+              <div class="social-card__icon-well">
+                <svg class="social-card__icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z" />
+                </svg>
+              </div>
+              <div class="social-card__meta">
+                <span class="social-card__name">YouTube</span>
+                <span dir="ltr" class="social-card__handle">@s3dhassan</span>
+              </div>
+            </a>
+          </div>
+        </nav>
+      </main>
+
+      <!-- Bottom Floating Dynamic Island (Contact) -->
+      <div class="island-anchor">
+        <div class="island-ring">
+          <div class="island-capsule" id="islandCapsule">
+            <!-- Idle View -->
+            <div class="island-view is-active" id="islandViewIdle">
+              <button type="button" class="island-cta" id="contactTriggerBtn">
+                <span class="island-cta__shimmer" aria-hidden="true"></span>
+                <span class="island-badge-icon" aria-hidden="true">
+                  <svg
+                    width="14"
+                    height="14"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <rect width="20" height="16" x="2" y="4" rx="2" />
+                    <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+                  </svg>
+                </span>
+                <span>تواصل معي</span>
+              </button>
+            </div>
+
+            <!-- Opened Confirmation + Copy Fallback View -->
+            <div class="island-view island-opened" id="islandViewOpened" role="status" aria-live="polite">
+              <div class="island-status">
+                <span class="island-status-icon" aria-hidden="true">
+                  <svg
+                    width="14"
+                    height="14"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <rect width="20" height="16" x="2" y="4" rx="2" />
+                    <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+                  </svg>
+                </span>
+                <span>جاري فتح البريد</span>
+              </div>
+
+              <span class="island-sep" aria-hidden="true"></span>
+
+              <button type="button" class="island-copy-btn" id="contactCopyBtn">
+                <svg
+                  width="13"
+                  height="13"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <rect width="14" height="14" x="8" y="8" rx="2" ry="2" />
+                  <path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2" />
+                </svg>
+                <span>نسخ</span>
+              </button>
+
+              <button type="button" class="island-close-btn" id="islandDismissBtn" aria-label="إغلاق">
+                <svg
+                  width="14"
+                  height="14"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <path d="M18 6 6 18" />
+                  <path d="m6 6 12 12" />
+                </svg>
+              </button>
+            </div>
+
+            <!-- Copied View -->
+            <div class="island-view island-copied" id="islandViewCopied" role="status" aria-live="polite">
+              <span class="island-status-icon" aria-hidden="true">
+                <svg
+                  width="14"
+                  height="14"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2.4"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M20 6 9 17l-5-5" />
+                </svg>
+              </span>
+              <span>تم النسخ بنجاح</span>
+            </div>
+          </div>
+        </div>
+      </div>
     </div>
-    <div style="flex:1;line-height:1.3">
-      <strong style="display:block;font-size:.95rem">إرسال بريد إلكتروني</strong>
-      <span style="font-size:.78rem;color:#cbd5e1">فتح تطبيق البريد لمراسلتي مباشرة</span>
-    </div>
-    <span style="color:#facc15;font-weight:bold">←</span>
-  </a>
 
-  <button type="button" class="close" onclick="closeC()">إغلاق</button>
-</div>
+    <script>
+      (function () {
+        "use strict";
 
-<script>
-function openC(){
-  document.getElementById('bg').classList.add('open');
-  document.getElementById('sh').classList.add('open');
-  document.getElementById('b1').classList.remove('active');
-  document.getElementById('b2').classList.add('active');
-}
-function closeC(){
-  document.getElementById('bg').classList.remove('open');
-  document.getElementById('sh').classList.remove('open');
-  document.getElementById('b2').classList.remove('active');
-  document.getElementById('b1').classList.add('active');
-}
-function goHome(){
-  closeC();
-  window.scrollTo({top:0,behavior:'smooth'});
-}
-</script>
-</body>
+        const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+        // --------------------------------------------------
+        // 1. Logo Fallback Handler
+        // --------------------------------------------------
+        const logoImg = document.getElementById("heroLogoImg");
+        const logoFallback = document.getElementById("heroLogoFallback");
+        if (logoImg && logoFallback) {
+          logoImg.addEventListener("error", function () {
+            logoImg.style.display = "none";
+            logoFallback.classList.add("is-visible");
+          });
+        }
+
+        // --------------------------------------------------
+        // 2. Smooth Ambient Cursor Spotlight & 3D Logo Tilt
+        // --------------------------------------------------
+        const spotlight = document.getElementById("cursorSpotlight");
+        const tiltStage = document.getElementById("heroTiltStage");
+        const heroBacklight = document.getElementById("heroBacklight");
+
+        if (!reducedMotion) {
+          let spotTargetX = -520;
+          let spotTargetY = -520;
+          let spotX = -520;
+          let spotY = -520;
+          let spotVisible = false;
+
+          let tiltTargetX = 0;
+          let tiltTargetY = 0;
+          let tiltTargetScale = 1;
+          let tiltX = 0;
+          let tiltY = 0;
+          let tiltScale = 1;
+
+          let glowTargetX = 0;
+          let glowTargetY = 0;
+          let glowX = 0;
+          let glowY = 0;
+
+          let animFrameId = null;
+
+          function animateLoop() {
+            const easeSpot = 0.08;
+            const easeTilt = 0.14;
+
+            spotX += (spotTargetX - spotX) * easeSpot;
+            spotY += (spotTargetY - spotY) * easeSpot;
+
+            tiltX += (tiltTargetX - tiltX) * easeTilt;
+            tiltY += (tiltTargetY - tiltY) * easeTilt;
+            tiltScale += (tiltTargetScale - tiltScale) * easeTilt;
+
+            glowX += (glowTargetX - glowX) * 0.1;
+            glowY += (glowTargetY - glowY) * 0.1;
+
+            if (spotlight && spotVisible) {
+              spotlight.style.transform = `translate3d(${spotX}px, ${spotY}px, 0)`;
+            }
+
+            if (tiltStage) {
+              tiltStage.style.transform = `rotateX(${tiltX.toFixed(3)}deg) rotateY(${tiltY.toFixed(3)}deg) scale(${tiltScale.toFixed(4)})`;
+            }
+
+            if (heroBacklight) {
+              heroBacklight.style.transform = `translate3d(${glowX.toFixed(2)}px, ${glowY.toFixed(2)}px, 0)`;
+            }
+
+            const settled =
+              Math.abs(spotTargetX - spotX) < 0.15 &&
+              Math.abs(spotTargetY - spotY) < 0.15 &&
+              Math.abs(tiltTargetX - tiltX) < 0.02 &&
+              Math.abs(tiltTargetY - tiltY) < 0.02 &&
+              Math.abs(tiltTargetScale - tiltScale) < 0.0005 &&
+              Math.abs(glowTargetX - glowX) < 0.05 &&
+              Math.abs(glowTargetY - glowY) < 0.05;
+
+            if (!settled) {
+              animFrameId = window.requestAnimationFrame(animateLoop);
+            } else {
+              animFrameId = null;
+            }
+          }
+
+          function scheduleFrame() {
+            if (animFrameId === null) {
+              animFrameId = window.requestAnimationFrame(animateLoop);
+            }
+          }
+
+          window.addEventListener(
+            "pointermove",
+            function (e) {
+              if (e.pointerType !== "mouse") return;
+              spotTargetX = e.clientX - 260;
+              spotTargetY = e.clientY - 260;
+              if (!spotVisible && spotlight) {
+                spotX = spotTargetX;
+                spotY = spotTargetY;
+                spotVisible = true;
+                spotlight.style.opacity = "0.4";
+              }
+              scheduleFrame();
+            },
+            { passive: true }
+          );
+
+          if (tiltStage) {
+            tiltStage.addEventListener("pointermove", function (e) {
+              if (e.pointerType !== "mouse") return;
+              const rect = tiltStage.getBoundingClientRect();
+              const nx = (e.clientX - rect.left) / rect.width - 0.5;
+              const ny = (e.clientY - rect.top) / rect.height - 0.5;
+              tiltTargetX = -ny * 16;
+              tiltTargetY = nx * 20;
+              tiltTargetScale = 1.028;
+              glowTargetX = nx * 36;
+              glowTargetY = ny * 28;
+              scheduleFrame();
+            });
+
+            tiltStage.addEventListener("pointerleave", function () {
+              tiltTargetX = 0;
+              tiltTargetY = 0;
+              tiltTargetScale = 1;
+              glowTargetX = 0;
+              glowTargetY = 0;
+              scheduleFrame();
+            });
+
+            tiltStage.addEventListener("pointerdown", function () {
+              tiltTargetScale = 0.98;
+              scheduleFrame();
+            });
+
+            tiltStage.addEventListener("pointerup", function () {
+              tiltTargetScale = 1;
+              scheduleFrame();
+            });
+          }
+        }
+
+        // --------------------------------------------------
+        // 3. Social Cards Pointer-Tracking Golden Glass Sheen
+        // --------------------------------------------------
+        const socialCards = document.querySelectorAll(".social-card");
+        socialCards.forEach(function (card) {
+          card.addEventListener("pointermove", function (e) {
+            const rect = card.getBoundingClientRect();
+            card.style.setProperty("--mx", `${e.clientX - rect.left}px`);
+            card.style.setProperty("--my", `${e.clientY - rect.top}px`);
+          });
+        });
+
+        // --------------------------------------------------
+        // 4. Bottom Floating Dynamic Island (Privacy-First Contact)
+        // --------------------------------------------------
+        const islandCapsule = document.getElementById("islandCapsule");
+        const viewIdle = document.getElementById("islandViewIdle");
+        const viewOpened = document.getElementById("islandViewOpened");
+        const viewCopied = document.getElementById("islandViewCopied");
+        const triggerBtn = document.getElementById("contactTriggerBtn");
+        const copyBtn = document.getElementById("contactCopyBtn");
+        const dismissBtn = document.getElementById("islandDismissBtn");
+
+        const views = {
+          idle: viewIdle,
+          opened: viewOpened,
+          copied: viewCopied,
+        };
+
+        let collapseTimer = null;
+
+        // Assembled strictly at runtime; never exposed as visible text in the DOM.
+        function getDestination() {
+          const user = ["s3d", "mhb"].join("");
+          const host = ["gmail", "com"].join(".");
+          return user + String.fromCharCode(64) + host;
+        }
+
+        function clearCollapseTimer() {
+          if (collapseTimer !== null) {
+            window.clearTimeout(collapseTimer);
+            collapseTimer = null;
+          }
+        }
+
+        function setIslandState(nextState) {
+          if (!islandCapsule) return;
+
+          const startWidth = islandCapsule.offsetWidth;
+          Object.keys(views).forEach(function (key) {
+            if (views[key]) {
+              views[key].classList.toggle("is-active", key === nextState);
+            }
+          });
+
+          if (reducedMotion) return;
+
+          islandCapsule.style.width = "auto";
+          const endWidth = islandCapsule.offsetWidth;
+
+          if (startWidth > 0 && endWidth > 0 && startWidth !== endWidth) {
+            islandCapsule.style.width = `${startWidth}px`;
+            void islandCapsule.offsetWidth; // Force reflow for smooth pill width morph
+            islandCapsule.style.width = `${endWidth}px`;
+
+            window.setTimeout(function () {
+              islandCapsule.style.width = "auto";
+            }, 380);
+          }
+        }
+
+        function scheduleReset(delayMs) {
+          clearCollapseTimer();
+          collapseTimer = window.setTimeout(function () {
+            setIslandState("idle");
+            collapseTimer = null;
+          }, delayMs);
+        }
+
+        if (triggerBtn) {
+          triggerBtn.addEventListener("click", function () {
+            const destination = getDestination();
+            const link = document.createElement("a");
+            link.href = "mailto:" + destination;
+            link.style.display = "none";
+            document.body.appendChild(link);
+            link.click();
+            document.body.removeChild(link);
+
+            setIslandState("opened");
+            scheduleReset(6000);
+          });
+        }
+
+        if (copyBtn) {
+          copyBtn.addEventListener("click", function () {
+            const destination = getDestination();
+
+            function onCopied() {
+              setIslandState("copied");
+              scheduleReset(2600);
+            }
+
+            if (navigator.clipboard && navigator.clipboard.writeText) {
+              navigator.clipboard.writeText(destination).then(onCopied).catch(function () {
+                fallbackCopy(destination);
+                onCopied();
+              });
+            } else {
+              fallbackCopy(destination);
+              onCopied();
+            }
+          });
+        }
+
+        function fallbackCopy(text) {
+          const textarea = document.createElement("textarea");
+          textarea.value = text;
+          textarea.setAttribute("readonly", "");
+          textarea.style.position = "fixed";
+          textarea.style.opacity = "0";
+          document.body.appendChild(textarea);
+          textarea.select();
+          document.execCommand("copy");
+          document.body.removeChild(textarea);
+        }
+
+        if (dismissBtn) {
+          dismissBtn.addEventListener("click", function () {
+            clearCollapseTimer();
+            setIslandState("idle");
+          });
+        }
+      })();
+    </script>
+  </body>
 </html>
