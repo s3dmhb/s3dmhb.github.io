@@ -230,7 +230,7 @@
       .top-signature {
         position: relative;
         z-index: 10;
-        padding-top: max(1.25rem, env(safe-area-inset-top));
+        padding-top: max(1.1rem, env(safe-area-inset-top));
         display: flex;
         align-items: center;
         justify-content: center;
@@ -269,13 +269,13 @@
         flex-direction: column;
         align-items: center;
         justify-content: center;
-        gap: 1.75rem;
+        gap: 1.35rem;
         padding: 0 0.5rem 5rem;
       }
 
       @media (min-width: 640px) {
         .main-stage {
-          gap: 2.25rem;
+          gap: 2.15rem;
           padding-bottom: 6rem;
         }
       }
@@ -306,10 +306,10 @@
       }
 
       .hero-backlight-aura {
-        width: 280px;
-        height: 200px;
+        width: 260px;
+        height: 185px;
         border-radius: 9999px;
-        filter: blur(72px);
+        filter: blur(70px);
         background: radial-gradient(
           ellipse at center,
           rgba(245, 184, 46, 0.24) 0%,
@@ -330,8 +330,8 @@
       .hero-tilt-stage {
         position: relative;
         z-index: 10;
-        width: 248px;
-        height: 183px;
+        width: 216px;
+        height: 159px;
         display: flex;
         align-items: center;
         justify-content: center;
@@ -344,15 +344,15 @@
 
       @media (min-width: 640px) {
         .hero-tilt-stage {
-          width: 320px;
-          height: 236px;
+          width: 310px;
+          height: 229px;
         }
       }
 
       @media (min-width: 768px) {
         .hero-tilt-stage {
-          width: 368px;
-          height: 271px;
+          width: 356px;
+          height: 263px;
         }
       }
 
@@ -382,7 +382,7 @@
       }
 
       .hero-logo-fallback__name {
-        font-size: 1.875rem;
+        font-size: 1.75rem;
         font-weight: 700;
         letter-spacing: -0.02em;
         color: #ffffff;
@@ -411,34 +411,41 @@
       }
 
       /* =========================
-         Social Media Glass Dock
+         Social Media Glass Dock (2x2 Mobile / 4-Col Desktop)
          ========================= */
       .social-dock {
         width: 100%;
-        max-width: 364px;
+        max-width: 348px;
         padding: 0 1rem;
       }
 
       @media (min-width: 640px) {
         .social-dock {
-          max-width: 540px;
+          max-width: 660px;
           padding: 0;
         }
       }
 
       @media (min-width: 768px) {
         .social-dock {
-          max-width: 620px;
+          max-width: 740px;
         }
       }
 
       .social-grid {
         display: grid;
-        grid-template-columns: repeat(3, minmax(0, 1fr));
+        grid-template-columns: repeat(2, minmax(0, 1fr));
         gap: 0.625rem;
       }
 
       @media (min-width: 640px) {
+        .social-grid {
+          grid-template-columns: repeat(4, minmax(0, 1fr));
+          gap: 0.875rem;
+        }
+      }
+
+      @media (min-width: 768px) {
         .social-grid {
           gap: 1rem;
         }
@@ -454,10 +461,10 @@
         text-decoration: none;
         color: var(--white);
         overflow: hidden;
-        border-radius: 22px;
+        border-radius: 20px;
         border: 1px solid rgba(255, 255, 255, 0.08);
-        padding: 1rem 0.625rem;
-        min-height: 112px;
+        padding: 0.75rem;
+        min-height: 96px;
         background: linear-gradient(
           180deg,
           rgba(255, 255, 255, 0.055) 0%,
@@ -470,7 +477,7 @@
           0 12px 32px -12px rgba(0, 0, 0, 0.65);
         opacity: 0;
         transform: translate3d(0, 18px, 0) scale(0.96);
-        animation: card-enter 0.6s var(--ease-out-expo) var(--stagger, 0.24s) forwards;
+        animation: card-enter 0.6s var(--ease-out-expo) var(--stagger, 0.22s) forwards;
         transition:
           transform 0.24s var(--ease-spring),
           border-color 0.2s ease,
@@ -481,8 +488,8 @@
       @media (min-width: 640px) {
         .social-card {
           border-radius: 24px;
-          padding: 1.25rem;
-          min-height: 132px;
+          padding: 1.25rem 1rem;
+          min-height: 128px;
         }
       }
 
@@ -544,14 +551,23 @@
 
       .social-card__arrow {
         position: absolute;
-        top: 0.75rem;
-        left: 0.75rem;
-        width: 14px;
-        height: 14px;
+        top: 0.625rem;
+        left: 0.625rem;
+        width: 13px;
+        height: 13px;
         color: rgba(255, 255, 255, 0.25);
         transition:
           color 0.2s ease,
           transform 0.2s var(--ease-out-expo);
+      }
+
+      @media (min-width: 640px) {
+        .social-card__arrow {
+          top: 0.75rem;
+          left: 0.75rem;
+          width: 14px;
+          height: 14px;
+        }
       }
 
       .social-card:hover .social-card__arrow {
@@ -562,10 +578,10 @@
       .social-card__icon-well {
         position: relative;
         z-index: 2;
-        width: 40px;
-        height: 40px;
-        margin-bottom: 0.625rem;
-        border-radius: 14px;
+        width: 36px;
+        height: 36px;
+        margin-bottom: 0.5rem;
+        border-radius: 12px;
         border: 1px solid rgba(255, 255, 255, 0.09);
         background: rgba(255, 255, 255, 0.045);
         color: var(--white);
@@ -583,6 +599,7 @@
           width: 44px;
           height: 44px;
           margin-bottom: 0.75rem;
+          border-radius: 14px;
         }
       }
 
@@ -593,15 +610,24 @@
       }
 
       .social-card__icon {
+        width: 18px;
+        height: 18px;
+        display: block;
+      }
+
+      .social-card__icon--wide {
         width: 19px;
         height: 19px;
-        display: block;
       }
 
       @media (min-width: 640px) {
         .social-card__icon {
-          width: 21px;
-          height: 21px;
+          width: 20px;
+          height: 20px;
+        }
+        .social-card__icon--wide {
+          width: 22px;
+          height: 22px;
         }
       }
 
@@ -1134,7 +1160,7 @@
         <!-- Subtle Golden Hairline Divider -->
         <div class="focal-divider" aria-hidden="true"></div>
 
-        <!-- Social Media Glass Dock -->
+        <!-- Social Media Glass Dock (4 Cards) -->
         <nav class="social-dock" aria-label="منصات التواصل الاجتماعي">
           <div class="social-grid">
             <!-- X (Twitter) -->
@@ -1144,7 +1170,7 @@
               rel="noopener noreferrer"
               aria-label="حساب X (@s3dmhb)"
               class="social-card"
-              style="--stagger: 0.24s;"
+              style="--stagger: 0.22s;"
             >
               <span class="social-card__sheen" aria-hidden="true"></span>
               <span class="social-card__top-glow" aria-hidden="true"></span>
@@ -1179,7 +1205,7 @@
               rel="noopener noreferrer"
               aria-label="حساب Instagram (@s3dmhb)"
               class="social-card"
-              style="--stagger: 0.32s;"
+              style="--stagger: 0.285s;"
             >
               <span class="social-card__sheen" aria-hidden="true"></span>
               <span class="social-card__top-glow" aria-hidden="true"></span>
@@ -1198,7 +1224,7 @@
               </svg>
               <div class="social-card__icon-well">
                 <svg
-                  class="social-card__icon"
+                  class="social-card__icon social-card__icon--wide"
                   viewBox="0 0 24 24"
                   fill="none"
                   stroke="currentColor"
@@ -1225,7 +1251,7 @@
               rel="noopener noreferrer"
               aria-label="قناة YouTube (@s3dhassan)"
               class="social-card"
-              style="--stagger: 0.40s;"
+              style="--stagger: 0.35s;"
             >
               <span class="social-card__sheen" aria-hidden="true"></span>
               <span class="social-card__top-glow" aria-hidden="true"></span>
@@ -1243,13 +1269,58 @@
                 <path d="M7 17V7h10" />
               </svg>
               <div class="social-card__icon-well">
-                <svg class="social-card__icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <svg
+                  class="social-card__icon social-card__icon--wide"
+                  viewBox="0 0 24 24"
+                  fill="currentColor"
+                  aria-hidden="true"
+                >
                   <path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z" />
                 </svg>
               </div>
               <div class="social-card__meta">
                 <span class="social-card__name">YouTube</span>
                 <span dir="ltr" class="social-card__handle">@s3dhassan</span>
+              </div>
+            </a>
+
+            <!-- Snapchat -->
+            <a
+              href="https://www.snapchat.com/add/s3dmhb"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="حساب Snapchat (@s3dmhb)"
+              class="social-card"
+              style="--stagger: 0.415s;"
+            >
+              <span class="social-card__sheen" aria-hidden="true"></span>
+              <span class="social-card__top-glow" aria-hidden="true"></span>
+              <svg
+                class="social-card__arrow"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path d="M17 17 7 7" />
+                <path d="M7 17V7h10" />
+              </svg>
+              <div class="social-card__icon-well">
+                <svg
+                  class="social-card__icon social-card__icon--wide"
+                  viewBox="0 0 24 24"
+                  fill="currentColor"
+                  aria-hidden="true"
+                >
+                  <path d="M12.206 2c.99 0 4.347.276 5.93 3.821.529 1.193.403 3.219.299 4.847l-.003.06c-.012.18-.022.345-.03.51.075.045.203.09.357.09.188 0 .394-.068.619-.145.146-.05.299-.103.45-.103.249 0 .493.095.676.263.226.207.35.477.342.742-.01.36-.239.696-.679 1.001-.21.145-.468.252-.715.355-.264.11-.513.214-.675.344-.12.096-.214.234-.114.484.426 1.06 1.356 2.502 3.12 2.863.268.055.446.271.433.524-.017.34-.295.689-.851.964-.558.276-1.33.437-2.208.575-.083.013-.157.078-.195.174-.048.12-.084.287-.124.47-.054.247-.114.525-.236.737-.15.262-.403.394-.749.394-.223 0-.476-.057-.765-.122-.353-.08-.753-.17-1.258-.17-.316 0-.627.043-.952.132-.482.132-.937.454-1.418.795-.671.475-1.365.966-2.369.966h-.068c-1.004 0-1.698-.491-2.369-.966-.481-.341-.936-.663-1.418-.795-.325-.089-.636-.132-.952-.132-.505 0-.905.09-1.258.17-.289.065-.542.122-.765.122-.346 0-.599-.132-.749-.394-.122-.212-.182-.49-.236-.737-.04-.183-.076-.35-.124-.47-.038-.096-.112-.161-.195-.174-.878-.138-1.65-.299-2.208-.575-.556-.275-.834-.624-.851-.964-.013-.253.165-.469.433-.524 1.764-.361 2.694-1.803 3.12-2.863.1-.25.006-.388-.114-.484-.162-.13-.411-.234-.675-.344-.247-.103-.505-.21-.715-.355-.44-.305-.669-.641-.679-1.001-.008-.265.116-.535.342-.742.183-.168.427-.263.676-.263.151 0 .304.053.45.103.225.077.431.145.619.145.154 0 .282-.045.357-.09-.008-.165-.018-.33-.03-.51l-.003-.06c-.104-1.628-.23-3.654.299-4.847C7.859 2.276 11.216 2 12.206 2z" />
+                </svg>
+              </div>
+              <div class="social-card__meta">
+                <span class="social-card__name">Snapchat</span>
+                <span dir="ltr" class="social-card__handle">@s3dmhb</span>
               </div>
             </a>
           </div>
